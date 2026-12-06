@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#14432F",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.DUMP",
+        "android.permission.VIBRATE"
+      ],
+      "package": "in.clothlab.app",
+      "predictiveBackGestureEnabled": false,
+      "versionCode": 1
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "accountDeletionUrl": "https://clothlab.in/account-deletion",
+      "accountDeletionUrlStatus": "NOT LIVE — BLOCKED until clothlab.in live (founder step). Do not submit until verified live.",
+      "eas": {
+        "projectId": "86a9e7ce-552f-47d4-a83c-01e22cc64b67"
+      },
+      "privacyPolicyUrl": "https://clothlab.in/privacy-policy",
+      "privacyPolicyUrlStatus": "NOT LIVE — BLOCKED until clothlab.in live (founder step). Do not submit until verified live.",
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      }
+    },
+    "icon": "./assets/icon.png",
+    "ios": {
+      "buildNumber": "1",
+      "bundleIdentifier": "in.clothlab.app",
+      "supportsTablet": false
+    },
+    "name": "ClothLab",
+    "orientation": "portrait",
+    "owner": "clothlabs-team",
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-secure-store",
+      "expo-sharing"
+    ],
+    "scheme": "clothlab",
+    "slug": "clothlab-app",
+    "splash": {
+      "backgroundColor": "#14432F",
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain"
+    },
+    "userInterfaceStyle": "light",
+    "version": "1.0.0",
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png",
+      "output": "static"
+    }
+  }
+}

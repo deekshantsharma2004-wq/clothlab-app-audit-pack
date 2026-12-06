@@ -1,0 +1,2184 @@
+{
+ "meta": {
+  "source": "clothlab-real-website/data.json (services+offers+public settings only)",
+  "extractedOn": "2026-12-06",
+  "serviceCount": 6,
+  "itemCount": 155
+ },
+ "settings": {
+  "serviceArea": "Jaipur, within a 20 km radius of the city centre",
+  "deliveryWording": "Back in 24–48 hours",
+  "priceCaveat": "Every item is priced on the published list — your exact total is confirmed at pickup, when your clothes are counted",
+  "instagram": "https://www.instagram.com/clothlab.jaipur/",
+  "supportEmail": "clothlabdotin@gmail.com",
+  "features": {
+   "calculator": true,
+   "stainGuide": true,
+   "timeline": true,
+   "stickyCta": true,
+   "priceCards": true,
+   "areaStrip": true
+  },
+  "offerActive": true
+ },
+ "offers": [
+  {
+   "id": "offer-first3",
+   "title": "FLAT 50% OFF",
+   "description": "on your first 3 orders",
+   "terms": "For new customers: FLAT 50% OFF on service charges on your first 3 completed orders in the app (one account per mobile number). Any small-order fee is shown in your order summary before you book. If XtraSaver or a promo code saves you more, the lower price applies automatically. Your saving shows in the app order summary before you book."
+  }
+ ],
+ "services": [
+  {
+   "slug": "wash-and-iron",
+   "name": "Wash & Iron",
+   "tagline": "Everyday laundry, washed with care and pressed crisp",
+   "cardLine": "Everyday wear",
+   "description": "Everyday laundry for daily wear — shirts, T-shirts, trousers, jeans, kurtas and more — washed and ironed, then folded or hung ready to wear.",
+   "priceFrom": 30,
+   "unit": "per piece",
+   "visible": true,
+   "items": [
+    {
+     "name": "Shirt",
+     "group": null,
+     "price": 30,
+     "xtraPrice": 19,
+     "variants": []
+    },
+    {
+     "name": "T-shirt",
+     "group": null,
+     "price": 30,
+     "xtraPrice": 19,
+     "variants": []
+    },
+    {
+     "name": "Pant",
+     "group": null,
+     "price": 30,
+     "xtraPrice": 19,
+     "variants": []
+    },
+    {
+     "name": "Jeans",
+     "group": null,
+     "price": 40,
+     "xtraPrice": 25,
+     "variants": []
+    },
+    {
+     "name": "Kurta",
+     "group": null,
+     "price": 40,
+     "xtraPrice": 25,
+     "variants": []
+    },
+    {
+     "name": "Shorts",
+     "group": null,
+     "price": 30,
+     "xtraPrice": 19,
+     "variants": []
+    },
+    {
+     "name": "Skirt",
+     "group": null,
+     "price": 30,
+     "xtraPrice": 19,
+     "variants": []
+    },
+    {
+     "name": "Track Pant",
+     "group": null,
+     "price": 30,
+     "xtraPrice": 19,
+     "variants": []
+    },
+    {
+     "name": "Pyjama",
+     "group": null,
+     "price": 30,
+     "xtraPrice": 19,
+     "variants": []
+    },
+    {
+     "name": "Dress",
+     "group": null,
+     "price": 39,
+     "xtraPrice": 29,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "slug": "steam-iron",
+   "name": "Steam Iron",
+   "tagline": "A sharp, crease-free steam finish, ready to wear",
+   "cardLine": "Shirts, pants, jeans & more",
+   "description": "Steam ironing for clothes that are already washed — shirts, pants, jeans, dresses and more, pressed and finished ready to wear.",
+   "priceFrom": 15,
+   "unit": "per piece",
+   "visible": true,
+   "items": [
+    {
+     "name": "Shirt",
+     "group": null,
+     "price": 15,
+     "xtraPrice": 9,
+     "variants": []
+    },
+    {
+     "name": "Pant",
+     "group": null,
+     "price": 15,
+     "xtraPrice": 9,
+     "variants": []
+    },
+    {
+     "name": "Jeans",
+     "group": null,
+     "price": 15,
+     "xtraPrice": 9,
+     "variants": []
+    },
+    {
+     "name": "Dress",
+     "group": null,
+     "price": 15,
+     "xtraPrice": 9,
+     "variants": []
+    },
+    {
+     "name": "T-shirt",
+     "group": null,
+     "price": 15,
+     "xtraPrice": 9,
+     "variants": []
+    },
+    {
+     "name": "Saree",
+     "group": null,
+     "price": 50,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "",
+       "price": 50,
+       "xtraPrice": 35
+      },
+      {
+       "name": "Heavy",
+       "note": "",
+       "price": 100,
+       "xtraPrice": 69
+      }
+     ]
+    },
+    {
+     "name": "Kurta",
+     "group": null,
+     "price": 15,
+     "xtraPrice": 9,
+     "variants": []
+    },
+    {
+     "name": "Palazzo",
+     "group": null,
+     "price": 15,
+     "xtraPrice": 9,
+     "variants": []
+    },
+    {
+     "name": "Coat",
+     "group": null,
+     "price": 80,
+     "xtraPrice": 39,
+     "variants": []
+    },
+    {
+     "name": "Jacket",
+     "group": null,
+     "price": 60,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Half Jacket",
+       "note": "",
+       "price": 60,
+       "xtraPrice": 39
+      },
+      {
+       "name": "Full Jacket",
+       "note": "",
+       "price": 100,
+       "xtraPrice": 59
+      },
+      {
+       "name": "Jacket With Hood",
+       "note": "",
+       "price": 120,
+       "xtraPrice": 69
+      },
+      {
+       "name": "Leather Jacket",
+       "note": "",
+       "price": 150,
+       "xtraPrice": 99
+      }
+     ]
+    },
+    {
+     "name": "Sweat shirt",
+     "group": null,
+     "price": 25,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "",
+       "price": 25,
+       "xtraPrice": 15
+      },
+      {
+       "name": "With hood",
+       "note": "",
+       "price": 35,
+       "xtraPrice": 20
+      }
+     ]
+    },
+    {
+     "name": "Sweater",
+     "group": null,
+     "price": 40,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Half",
+       "note": "",
+       "price": 40,
+       "xtraPrice": 29
+      },
+      {
+       "name": "Full",
+       "note": "",
+       "price": 45,
+       "xtraPrice": 35
+      },
+      {
+       "name": "Heavy",
+       "note": "",
+       "price": 55,
+       "xtraPrice": 39
+      }
+     ]
+    },
+    {
+     "name": "Dhoti",
+     "group": null,
+     "price": 55,
+     "xtraPrice": 39,
+     "variants": []
+    },
+    {
+     "name": "Safari Suit",
+     "group": null,
+     "price": 100,
+     "xtraPrice": 69,
+     "variants": []
+    },
+    {
+     "name": "Achkan",
+     "group": null,
+     "price": 150,
+     "xtraPrice": 99,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "slug": "dry-cleaning",
+   "name": "Dry Cleaning",
+   "tagline": "Expert care for the clothes water can't touch",
+   "cardLine": "Special care",
+   "description": "Dry cleaning for garments that need specialist care — suits, sarees, lehengas, blazers, woollens and embellished outfits.",
+   "priceFrom": 35,
+   "unit": "per piece",
+   "visible": true,
+   "items": [
+    {
+     "name": "Kurta",
+     "group": "Women",
+     "price": 120,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 120,
+       "xtraPrice": 69
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 165,
+       "xtraPrice": 99
+      }
+     ]
+    },
+    {
+     "name": "Salwar",
+     "group": "Women",
+     "price": 120,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 120,
+       "xtraPrice": 69
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 150,
+       "xtraPrice": 99
+      },
+      {
+       "name": "Heavy",
+       "note": "Full work, heavy lining",
+       "price": 200,
+       "xtraPrice": 149
+      }
+     ]
+    },
+    {
+     "name": "Palazzo",
+     "group": "Women",
+     "price": 110,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 110,
+       "xtraPrice": 69
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 150,
+       "xtraPrice": 99
+      },
+      {
+       "name": "Heavy",
+       "note": "Full work, heavy lining",
+       "price": 200,
+       "xtraPrice": 149
+      }
+     ]
+    },
+    {
+     "name": "Dupatta",
+     "group": "Women",
+     "price": 80,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 80,
+       "xtraPrice": 49
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 110,
+       "xtraPrice": 69
+      }
+     ]
+    },
+    {
+     "name": "Saree",
+     "group": "Women",
+     "price": 150,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 150,
+       "xtraPrice": 99
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 200,
+       "xtraPrice": 159
+      },
+      {
+       "name": "Heavy",
+       "note": "Full work, heavy lining",
+       "price": 250,
+       "xtraPrice": 199
+      }
+     ]
+    },
+    {
+     "name": "Petticoat",
+     "group": "Women",
+     "price": 90,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Blouse",
+     "group": "Women",
+     "price": 85,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 85,
+       "xtraPrice": 49
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 110,
+       "xtraPrice": 69
+      },
+      {
+       "name": "Heavy",
+       "note": "Full work, heavy lining",
+       "price": 165,
+       "xtraPrice": 99
+      }
+     ]
+    },
+    {
+     "name": "Lehenga",
+     "group": "Women",
+     "price": 330,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 330,
+       "xtraPrice": 210
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 550,
+       "xtraPrice": 350
+      },
+      {
+       "name": "Heavy",
+       "note": "Full work, heavy lining",
+       "price": 880,
+       "xtraPrice": 560
+      }
+     ]
+    },
+    {
+     "name": "Dress",
+     "group": "Women",
+     "price": 220,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 220,
+       "xtraPrice": 120
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 330,
+       "xtraPrice": 199
+      }
+     ]
+    },
+    {
+     "name": "Long Dress",
+     "group": "Women",
+     "price": 440,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 440,
+       "xtraPrice": 249
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 550,
+       "xtraPrice": 349
+      }
+     ]
+    },
+    {
+     "name": "Short Skirt",
+     "group": "Women",
+     "price": 135,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 135,
+       "xtraPrice": 79
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 155,
+       "xtraPrice": 99
+      }
+     ]
+    },
+    {
+     "name": "Long Skirt",
+     "group": "Women",
+     "price": 220,
+     "xtraPrice": 149,
+     "variants": []
+    },
+    {
+     "name": "Top",
+     "group": "Women",
+     "price": 110,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 110,
+       "xtraPrice": 69
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 130,
+       "xtraPrice": 89
+      },
+      {
+       "name": "Heavy",
+       "note": "Full work, heavy lining",
+       "price": 165,
+       "xtraPrice": 99
+      }
+     ]
+    },
+    {
+     "name": "Shirt",
+     "group": "Women",
+     "price": 100,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "T-shirt",
+     "group": "Women",
+     "price": 100,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "Pants",
+     "group": "Women",
+     "price": 100,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "Jeans",
+     "group": "Women",
+     "price": 100,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "Jumper",
+     "group": "Women",
+     "price": 130,
+     "xtraPrice": 79,
+     "variants": []
+    },
+    {
+     "name": "Dungaree",
+     "group": "Women",
+     "price": 125,
+     "xtraPrice": 69,
+     "variants": []
+    },
+    {
+     "name": "Legging",
+     "group": "Women",
+     "price": 100,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "Capri",
+     "group": "Women",
+     "price": 125,
+     "xtraPrice": 69,
+     "variants": []
+    },
+    {
+     "name": "Slacks",
+     "group": "Women",
+     "price": 80,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Track Pant",
+     "group": "Women",
+     "price": 100,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "Stocking",
+     "group": "Women",
+     "price": 50,
+     "xtraPrice": 35,
+     "variants": []
+    },
+    {
+     "name": "Brassiere",
+     "group": "Women",
+     "price": 85,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Woollen Top",
+     "group": "Women",
+     "price": 200,
+     "xtraPrice": 119,
+     "variants": []
+    },
+    {
+     "name": "Coat",
+     "group": "Women",
+     "price": 300,
+     "xtraPrice": 189,
+     "variants": []
+    },
+    {
+     "name": "Long Coat",
+     "group": "Women",
+     "price": 385,
+     "xtraPrice": 249,
+     "variants": []
+    },
+    {
+     "name": "Jacket",
+     "group": "Women",
+     "price": 350,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Half",
+       "note": "Sleeveless or short",
+       "price": 350,
+       "xtraPrice": 199
+      },
+      {
+       "name": "Full",
+       "note": "Full sleeves",
+       "price": 400,
+       "xtraPrice": 249
+      },
+      {
+       "name": "Hooded",
+       "note": "With a hood",
+       "price": 350,
+       "xtraPrice": 199
+      }
+     ]
+    },
+    {
+     "name": "Sweatshirt",
+     "group": "Women",
+     "price": 150,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Half sleeve",
+       "note": "",
+       "price": 150,
+       "xtraPrice": 89
+      },
+      {
+       "name": "Half sleeve, thick",
+       "note": "",
+       "price": 160,
+       "xtraPrice": 99
+      },
+      {
+       "name": "Full sleeve",
+       "note": "",
+       "price": 200,
+       "xtraPrice": 119
+      },
+      {
+       "name": "Full sleeve, thick",
+       "note": "",
+       "price": 160,
+       "xtraPrice": 99
+      }
+     ]
+    },
+    {
+     "name": "Sweater",
+     "group": "Women",
+     "price": 115,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Half sleeve",
+       "note": "",
+       "price": 115,
+       "xtraPrice": 69
+      },
+      {
+       "name": "Half sleeve, heavy",
+       "note": "",
+       "price": 235,
+       "xtraPrice": 149
+      },
+      {
+       "name": "Full sleeve",
+       "note": "",
+       "price": 260,
+       "xtraPrice": 169
+      },
+      {
+       "name": "Full sleeve, heavy",
+       "note": "",
+       "price": 285,
+       "xtraPrice": 189
+      }
+     ]
+    },
+    {
+     "name": "Long Pullover",
+     "group": "Women",
+     "price": 275,
+     "xtraPrice": 169,
+     "variants": []
+    },
+    {
+     "name": "Stole",
+     "group": "Women",
+     "price": 100,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 100,
+       "xtraPrice": 59
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 125,
+       "xtraPrice": 79
+      },
+      {
+       "name": "Heavy",
+       "note": "Full work, heavy lining",
+       "price": 180,
+       "xtraPrice": 110
+      }
+     ]
+    },
+    {
+     "name": "Shawl",
+     "group": "Women",
+     "price": 200,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 200,
+       "xtraPrice": 120
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 250,
+       "xtraPrice": 169
+      },
+      {
+       "name": "Heavy",
+       "note": "Full work, heavy lining",
+       "price": 330,
+       "xtraPrice": 199
+      }
+     ]
+    },
+    {
+     "name": "Scarf",
+     "group": "Women",
+     "price": 85,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Shirt",
+     "group": "Men",
+     "price": 100,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Cotton",
+       "note": "Regular cotton or blend",
+       "price": 100,
+       "xtraPrice": 59
+      },
+      {
+       "name": "Silk",
+       "note": "Silk or satin",
+       "price": 120,
+       "xtraPrice": 79
+      },
+      {
+       "name": "Woollen",
+       "note": "Wool or flannel",
+       "price": 135,
+       "xtraPrice": 89
+      }
+     ]
+    },
+    {
+     "name": "T-shirt",
+     "group": "Men",
+     "price": 100,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "Pants",
+     "group": "Men",
+     "price": 100,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "Jeans",
+     "group": "Men",
+     "price": 100,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "Shorts",
+     "group": "Men",
+     "price": 100,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Pyjama",
+     "group": "Men",
+     "price": 100,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "Capri",
+     "group": "Men",
+     "price": 100,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "Sweat Pants",
+     "group": "Men",
+     "price": 135,
+     "xtraPrice": 79,
+     "variants": []
+    },
+    {
+     "name": "Track Pants",
+     "group": "Men",
+     "price": 100,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "Swimming Costume",
+     "group": "Men",
+     "price": 80,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Underwear",
+     "group": "Men",
+     "price": 55,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Vest",
+     "group": "Men",
+     "price": 55,
+     "xtraPrice": 29,
+     "variants": []
+    },
+    {
+     "name": "Kurta",
+     "group": "Men",
+     "price": 125,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 125,
+       "xtraPrice": 69
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 150,
+       "xtraPrice": 99
+      }
+     ]
+    },
+    {
+     "name": "Dhoti",
+     "group": "Men",
+     "price": 100,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "Safari Suit",
+     "group": "Men",
+     "price": 220,
+     "xtraPrice": 140,
+     "variants": []
+    },
+    {
+     "name": "Achkan",
+     "group": "Men",
+     "price": 330,
+     "xtraPrice": 210,
+     "variants": []
+    },
+    {
+     "name": "Coat",
+     "group": "Men",
+     "price": 275,
+     "xtraPrice": 175,
+     "variants": []
+    },
+    {
+     "name": "Waistcoat",
+     "group": "Men",
+     "price": 175,
+     "xtraPrice": 99,
+     "variants": []
+    },
+    {
+     "name": "Long Coat",
+     "group": "Men",
+     "price": 330,
+     "xtraPrice": 199,
+     "variants": []
+    },
+    {
+     "name": "Jacket",
+     "group": "Men",
+     "price": 175,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Half",
+       "note": "Sleeveless or short",
+       "price": 175,
+       "xtraPrice": 99
+      },
+      {
+       "name": "Full",
+       "note": "Full sleeves",
+       "price": 200,
+       "xtraPrice": 129
+      },
+      {
+       "name": "Hooded",
+       "note": "With a hood",
+       "price": 250,
+       "xtraPrice": 179
+      }
+     ]
+    },
+    {
+     "name": "Leather Jacket",
+     "group": "Men",
+     "price": 440,
+     "xtraPrice": 280,
+     "variants": []
+    },
+    {
+     "name": "Sweatshirt",
+     "group": "Men",
+     "price": 175,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Regular",
+       "note": "",
+       "price": 175,
+       "xtraPrice": 99
+      },
+      {
+       "name": "Hooded",
+       "note": "",
+       "price": 220,
+       "xtraPrice": 149
+      }
+     ]
+    },
+    {
+     "name": "Sweater",
+     "group": "Men",
+     "price": 135,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Half sleeve",
+       "note": "",
+       "price": 135,
+       "xtraPrice": 79
+      },
+      {
+       "name": "Full sleeve",
+       "note": "",
+       "price": 175,
+       "xtraPrice": 99
+      },
+      {
+       "name": "Heavy",
+       "note": "Thick knit",
+       "price": 220,
+       "xtraPrice": 149
+      }
+     ]
+    },
+    {
+     "name": "Shirt",
+     "group": "Kids",
+     "price": 90,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Cotton",
+       "note": "Regular cotton or blend",
+       "price": 90,
+       "xtraPrice": 49
+      },
+      {
+       "name": "Woollen",
+       "note": "Wool or flannel",
+       "price": 110,
+       "xtraPrice": 69
+      }
+     ]
+    },
+    {
+     "name": "T-shirt",
+     "group": "Kids",
+     "price": 90,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Top",
+     "group": "Kids",
+     "price": 90,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 90,
+       "xtraPrice": 49
+      },
+      {
+       "name": "Heavy",
+       "note": "Full work, heavy lining",
+       "price": 110,
+       "xtraPrice": 69
+      }
+     ]
+    },
+    {
+     "name": "Pants",
+     "group": "Kids",
+     "price": 90,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Jeans",
+     "group": "Kids",
+     "price": 90,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Capri",
+     "group": "Kids",
+     "price": 80,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Shorts",
+     "group": "Kids",
+     "price": 70,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "Jumper",
+     "group": "Kids",
+     "price": 135,
+     "xtraPrice": 79,
+     "variants": []
+    },
+    {
+     "name": "Dungaree",
+     "group": "Kids",
+     "price": 135,
+     "xtraPrice": 79,
+     "variants": []
+    },
+    {
+     "name": "Frock",
+     "group": "Kids",
+     "price": 150,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Frock 1",
+       "note": "",
+       "price": 150,
+       "xtraPrice": 89
+      },
+      {
+       "name": "Frock 2",
+       "note": "",
+       "price": 275,
+       "xtraPrice": 175
+      }
+     ]
+    },
+    {
+     "name": "Skirt",
+     "group": "Kids",
+     "price": 90,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 90,
+       "xtraPrice": 49
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 130,
+       "xtraPrice": 69
+      },
+      {
+       "name": "Heavy",
+       "note": "Full work, heavy lining",
+       "price": 180,
+       "xtraPrice": 99
+      }
+     ]
+    },
+    {
+     "name": "Dress",
+     "group": "Kids",
+     "price": 130,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 130,
+       "xtraPrice": 69
+      },
+      {
+       "name": "Heavy",
+       "note": "Full work, heavy lining",
+       "price": 245,
+       "xtraPrice": 149
+      }
+     ]
+    },
+    {
+     "name": "Legging",
+     "group": "Kids",
+     "price": 90,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Track Pant",
+     "group": "Kids",
+     "price": 100,
+     "xtraPrice": 59,
+     "variants": []
+    },
+    {
+     "name": "Swimming Costume",
+     "group": "Kids",
+     "price": 55,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Baby Blanket",
+     "group": "Kids",
+     "price": 115,
+     "xtraPrice": 89,
+     "variants": []
+    },
+    {
+     "name": "Sherwani",
+     "group": "Kids",
+     "price": 300,
+     "xtraPrice": 199,
+     "variants": []
+    },
+    {
+     "name": "Kurta",
+     "group": "Kids",
+     "price": 100,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 100,
+       "xtraPrice": 59
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 120,
+       "xtraPrice": 69
+      }
+     ]
+    },
+    {
+     "name": "Salwar",
+     "group": "Kids",
+     "price": 100,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 100,
+       "xtraPrice": 59
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 135,
+       "xtraPrice": 79
+      }
+     ]
+    },
+    {
+     "name": "Dupatta",
+     "group": "Kids",
+     "price": 70,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 70,
+       "xtraPrice": 49
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 80,
+       "xtraPrice": 59
+      }
+     ]
+    },
+    {
+     "name": "Blouse",
+     "group": "Kids",
+     "price": 90,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 90,
+       "xtraPrice": 49
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 120,
+       "xtraPrice": 69
+      }
+     ]
+    },
+    {
+     "name": "Lehenga",
+     "group": "Kids",
+     "price": 250,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 250,
+       "xtraPrice": 149
+      },
+      {
+       "name": "Heavy",
+       "note": "Full work, heavy lining",
+       "price": 360,
+       "xtraPrice": 229
+      }
+     ]
+    },
+    {
+     "name": "Coat",
+     "group": "Kids",
+     "price": 115,
+     "xtraPrice": 69,
+     "variants": []
+    },
+    {
+     "name": "Waistcoat",
+     "group": "Kids",
+     "price": 150,
+     "xtraPrice": 99,
+     "variants": []
+    },
+    {
+     "name": "Long Coat",
+     "group": "Kids",
+     "price": 235,
+     "xtraPrice": 149,
+     "variants": []
+    },
+    {
+     "name": "Long Pullover",
+     "group": "Kids",
+     "price": 235,
+     "xtraPrice": 149,
+     "variants": []
+    },
+    {
+     "name": "Jacket",
+     "group": "Kids",
+     "price": 235,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Full or Hooded",
+       "note": "Full sleeves",
+       "price": 235,
+       "xtraPrice": 149
+      }
+     ]
+    },
+    {
+     "name": "Leather Jacket",
+     "group": "Kids",
+     "price": 360,
+     "xtraPrice": 199,
+     "variants": []
+    },
+    {
+     "name": "Sweatshirt",
+     "group": "Kids",
+     "price": 160,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Regular",
+       "note": "",
+       "price": 160,
+       "xtraPrice": 99
+      }
+     ]
+    },
+    {
+     "name": "Sweater",
+     "group": "Kids",
+     "price": 115,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Half sleeve",
+       "note": "",
+       "price": 115,
+       "xtraPrice": 59
+      },
+      {
+       "name": "Full sleeve",
+       "note": "",
+       "price": 180,
+       "xtraPrice": 99
+      },
+      {
+       "name": "Heavy",
+       "note": "Thick knit",
+       "price": 235,
+       "xtraPrice": 120
+      }
+     ]
+    },
+    {
+     "name": "Soft Toy",
+     "group": "Others",
+     "price": 165,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Small",
+       "note": "Fits in one hand",
+       "price": 165,
+       "xtraPrice": 99
+      },
+      {
+       "name": "Medium",
+       "note": "Up to 1 ft",
+       "price": 220,
+       "xtraPrice": 149
+      },
+      {
+       "name": "Large",
+       "note": "Up to 2 ft",
+       "price": 275,
+       "xtraPrice": 175
+      },
+      {
+       "name": "Extra large",
+       "note": "Up to 3 ft",
+       "price": 385,
+       "xtraPrice": 245
+      },
+      {
+       "name": "Jumbo",
+       "note": "Bigger than 3 ft",
+       "price": 550,
+       "xtraPrice": 350
+      }
+     ]
+    },
+    {
+     "name": "Suitcase",
+     "group": "Others",
+     "price": 300,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Suitcase 1",
+       "note": "",
+       "price": 300,
+       "xtraPrice": 199
+      },
+      {
+       "name": "Suitcase 2",
+       "note": "",
+       "price": 410,
+       "xtraPrice": 260
+      },
+      {
+       "name": "Suitcase 3",
+       "note": "",
+       "price": 520,
+       "xtraPrice": 330
+      }
+     ]
+    },
+    {
+     "name": "Handbag (Canvas)",
+     "group": "Others",
+     "price": 250,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Handbag (Canvas) 1",
+       "note": "",
+       "price": 250,
+       "xtraPrice": 159
+      },
+      {
+       "name": "Handbag (Canvas) 2",
+       "note": "",
+       "price": 300,
+       "xtraPrice": 199
+      },
+      {
+       "name": "Handbag (Canvas) 3",
+       "note": "",
+       "price": 350,
+       "xtraPrice": 250
+      }
+     ]
+    },
+    {
+     "name": "Handbag (Leather)",
+     "group": "Others",
+     "price": 410,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Handbag (Leather) 1",
+       "note": "",
+       "price": 410,
+       "xtraPrice": 259
+      },
+      {
+       "name": "Handbag (Leather) 2",
+       "note": "",
+       "price": 465,
+       "xtraPrice": 299
+      }
+     ]
+    },
+    {
+     "name": "Wallet",
+     "group": "Others",
+     "price": 165,
+     "xtraPrice": null,
+     "variants": []
+    },
+    {
+     "name": "Helmet",
+     "group": "Others",
+     "price": 385,
+     "xtraPrice": null,
+     "variants": []
+    },
+    {
+     "name": "Car Seat Cover",
+     "group": "Others",
+     "price": 330,
+     "xtraPrice": null,
+     "variants": []
+    },
+    {
+     "name": "Seat Cover",
+     "group": "Others",
+     "price": 85,
+     "xtraPrice": null,
+     "variants": []
+    },
+    {
+     "name": "Handkerchief",
+     "group": "Others",
+     "price": 35,
+     "xtraPrice": null,
+     "variants": []
+    },
+    {
+     "name": "Hat",
+     "group": "Others",
+     "price": 100,
+     "xtraPrice": null,
+     "variants": []
+    },
+    {
+     "name": "Cap",
+     "group": "Others",
+     "price": 150,
+     "xtraPrice": null,
+     "variants": []
+    },
+    {
+     "name": "Muffler",
+     "group": "Others",
+     "price": 120,
+     "xtraPrice": null,
+     "variants": []
+    },
+    {
+     "name": "Rain Coat",
+     "group": "Others",
+     "price": 240,
+     "xtraPrice": null,
+     "variants": []
+    },
+    {
+     "name": "Tie",
+     "group": "Others",
+     "price": 55,
+     "xtraPrice": null,
+     "variants": []
+    },
+    {
+     "name": "Bath Robe",
+     "group": "Others",
+     "price": 180,
+     "xtraPrice": null,
+     "variants": []
+    },
+    {
+     "name": "Belt",
+     "group": "Others",
+     "price": 165,
+     "xtraPrice": null,
+     "variants": []
+    },
+    {
+     "name": "Gloves",
+     "group": "Others",
+     "price": 85,
+     "xtraPrice": null,
+     "variants": []
+    },
+    {
+     "name": "Socks",
+     "group": "Others",
+     "price": 85,
+     "xtraPrice": null,
+     "variants": []
+    },
+    {
+     "name": "Face Mask",
+     "group": "Others",
+     "price": 45,
+     "xtraPrice": null,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "slug": "shoe-cleaning",
+   "name": "Shoe Cleaning",
+   "tagline": "Sneakers and shoes, deep-cleaned back to fresh",
+   "cardLine": "Sneakers to formals",
+   "description": "Cleaning for shoes — sneakers, sports shoes and leather shoes, including uppers, soles and laces.",
+   "priceFrom": 300,
+   "unit": "per pair",
+   "visible": true,
+   "items": [
+    {
+     "name": "Sports Shoes",
+     "group": null,
+     "price": 300,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Regular",
+       "note": "Canvas, mesh or knit",
+       "price": 300,
+       "xtraPrice": 149
+      },
+      {
+       "name": "Heavy",
+       "note": "High-tops, heavy soiling",
+       "price": 400,
+       "xtraPrice": 250
+      }
+     ]
+    },
+    {
+     "name": "Leather Shoes",
+     "group": null,
+     "price": 400,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Regular",
+       "note": "Formal or casual leather",
+       "price": 400,
+       "xtraPrice": 249
+      },
+      {
+       "name": "Heavy",
+       "note": "Boots, suede or heavy soiling",
+       "price": 500,
+       "xtraPrice": 350
+      }
+     ]
+    },
+    {
+     "name": "Loafers",
+     "group": null,
+     "price": 400,
+     "xtraPrice": 250,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "slug": "bed-and-bath",
+   "name": "Bed & Bath",
+   "tagline": "Bedsheets, blankets and towels, hotel-fresh",
+   "cardLine": "Bedsheets, blankets, towels",
+   "description": "Laundry for home linen — bedsheets, blankets, quilts, towels and bath linen, washed and returned folded.",
+   "priceFrom": 85,
+   "unit": "per piece",
+   "visible": true,
+   "items": [
+    {
+     "name": "Blanket",
+     "group": "Bedding",
+     "price": 330,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Single",
+       "note": "Single bed",
+       "price": 330,
+       "xtraPrice": 199
+      },
+      {
+       "name": "Double",
+       "note": "Double bed",
+       "price": 500,
+       "xtraPrice": 299
+      },
+      {
+       "name": "Single, heavy",
+       "note": "Single bed, thick",
+       "price": 400,
+       "xtraPrice": 249
+      },
+      {
+       "name": "Double, heavy",
+       "note": "Double bed, thick",
+       "price": 550,
+       "xtraPrice": 349
+      }
+     ]
+    },
+    {
+     "name": "Quilt",
+     "group": "Bedding",
+     "price": 385,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Single",
+       "note": "Single bed",
+       "price": 385,
+       "xtraPrice": 249
+      },
+      {
+       "name": "Double",
+       "note": "Double bed",
+       "price": 550,
+       "xtraPrice": 349
+      }
+     ]
+    },
+    {
+     "name": "Quilt Cover",
+     "group": "Bedding",
+     "price": 210,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Single",
+       "note": "Single bed",
+       "price": 210,
+       "xtraPrice": 119
+      },
+      {
+       "name": "Double",
+       "note": "Double bed",
+       "price": 300,
+       "xtraPrice": 189
+      }
+     ]
+    },
+    {
+     "name": "Duvet",
+     "group": "Bedding",
+     "price": 300,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Single",
+       "note": "Single bed",
+       "price": 300,
+       "xtraPrice": 189
+      },
+      {
+       "name": "Double",
+       "note": "Double bed",
+       "price": 350,
+       "xtraPrice": 229
+      }
+     ]
+    },
+    {
+     "name": "Bedsheet",
+     "group": "Bedding",
+     "price": 180,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Single",
+       "note": "Single bed",
+       "price": 180,
+       "xtraPrice": 110
+      },
+      {
+       "name": "Double",
+       "note": "Double bed",
+       "price": 235,
+       "xtraPrice": 149
+      }
+     ]
+    },
+    {
+     "name": "Pillow Cover",
+     "group": "Bedding",
+     "price": 85,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Mattress Cover",
+     "group": "Bedding",
+     "price": 85,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Single",
+       "note": "Single bed",
+       "price": 85,
+       "xtraPrice": 49
+      }
+     ]
+    },
+    {
+     "name": "Bed Head Cover",
+     "group": "Bedding",
+     "price": 150,
+     "xtraPrice": 89,
+     "variants": []
+    },
+    {
+     "name": "Bath Towel",
+     "group": "Bath",
+     "price": 85,
+     "xtraPrice": 49,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "slug": "household-cleaning",
+   "name": "Household Cleaning",
+   "tagline": "Curtains, sofa covers and carpets — cleaned and returned fresh",
+   "cardLine": "Curtains, sofa covers, carpets",
+   "description": "Cleaning for large household fabrics — curtains, sofa covers and carpets that are heavy work to clean at home.",
+   "priceFrom": 50,
+   "unit": "per piece",
+   "visible": true,
+   "items": [
+    {
+     "name": "Curtain",
+     "group": "Curtains & Blinds",
+     "price": 150,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Small",
+       "note": "window curtains",
+       "price": 150,
+       "xtraPrice": 99
+      },
+      {
+       "name": "Medium",
+       "note": "average door curtain",
+       "price": 200,
+       "xtraPrice": 130
+      },
+      {
+       "name": "Large",
+       "note": "long curtain",
+       "price": 250,
+       "xtraPrice": 150
+      }
+     ]
+    },
+    {
+     "name": "Curtain Belt",
+     "group": "Curtains & Blinds",
+     "price": 90,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Blind",
+     "group": "Curtains & Blinds",
+     "price": 185,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Window",
+       "note": "Window blind",
+       "price": 185,
+       "xtraPrice": 119
+      },
+      {
+       "name": "Door",
+       "note": "Door blind",
+       "price": 250,
+       "xtraPrice": 149
+      }
+     ]
+    },
+    {
+     "name": "Sofa Cover",
+     "group": "Furnishings",
+     "price": 125,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Medium",
+       "note": "One or two seats",
+       "price": 125,
+       "xtraPrice": 69
+      },
+      {
+       "name": "Large",
+       "note": "Three seats or more",
+       "price": 180,
+       "xtraPrice": 109
+      }
+     ]
+    },
+    {
+     "name": "Cushion Cover",
+     "group": "Furnishings",
+     "price": 125,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 125,
+       "xtraPrice": 59
+      },
+      {
+       "name": "Heavy",
+       "note": "Full work, heavy lining",
+       "price": 150,
+       "xtraPrice": 69
+      }
+     ]
+    },
+    {
+     "name": "Cushion",
+     "group": "Furnishings",
+     "price": 150,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Plain",
+       "note": "Cotton or simple fabric",
+       "price": 150,
+       "xtraPrice": 99
+      },
+      {
+       "name": "Embroidered",
+       "note": "Zari, thread or mirror work",
+       "price": 180,
+       "xtraPrice": 130
+      },
+      {
+       "name": "Heavy",
+       "note": "Full work, heavy lining",
+       "price": 245,
+       "xtraPrice": 150
+      }
+     ]
+    },
+    {
+     "name": "Chair Cover",
+     "group": "Furnishings",
+     "price": 50,
+     "xtraPrice": 29,
+     "variants": []
+    },
+    {
+     "name": "Carpet",
+     "group": "Floor & Table",
+     "price": 55,
+     "xtraPrice": null,
+     "unit": "per sq ft",
+     "variants": []
+    },
+    {
+     "name": "Foot Mat",
+     "group": "Floor & Table",
+     "price": 85,
+     "xtraPrice": 49,
+     "variants": []
+    },
+    {
+     "name": "Table Cloth",
+     "group": "Floor & Table",
+     "price": 115,
+     "xtraPrice": null,
+     "variants": [
+      {
+       "name": "Small",
+       "note": "Up to 4 seats",
+       "price": 115,
+       "xtraPrice": 59
+      },
+      {
+       "name": "Large",
+       "note": "Six seats or more",
+       "price": 180,
+       "xtraPrice": 99
+      }
+     ]
+    },
+    {
+     "name": "Table Mat",
+     "group": "Floor & Table",
+     "price": 50,
+     "xtraPrice": 29,
+     "variants": []
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "id": 1,
+   "question": "How do I place an order?",
+   "answer": "Ordering happens in the ClothLab app. In the app, choose your services, pick a pickup date and a time slot, and we will collect from your doorstep."
+  },
+  {
+   "id": 2,
+   "question": "Where does ClothLab deliver?",
+   "answer": "We offer doorstep pickup and delivery in Jaipur, within a 20 km radius of the city centre. Just share your address while ordering and we collect from your doorstep."
+  },
+  {
+   "id": 3,
+   "question": "How is my bill calculated?",
+   "answer": "ClothLab's starting prices are: Wash & Iron from ₹30, Steam Iron from ₹15, Dry Cleaning from ₹35, Shoe Cleaning from ₹300, Bed & Bath from ₹85 and Household Cleaning from ₹50. Every item is priced on the published list — your exact total is confirmed at pickup, when your clothes are counted. Orders below ₹198 carry a small-order fee of ₹30. In the app, every price is shown before you order, and you check your order summary before you book."
+  },
+  {
+   "id": 4,
+   "question": "How do I pay?",
+   "answer": "Pay by cash or UPI on delivery."
+  },
+  {
+   "id": 5,
+   "question": "How long does it take?",
+   "answer": "Back in 24–48 hours. In the app, your order code appears right after you book — email it to us with any change you'd like, and we'll sort it."
+  },
+  {
+   "id": 6,
+   "question": "What if I need to change or cancel my pickup?",
+   "answer": "Email us at clothlabdotin@gmail.com or message us on Instagram (@clothlab.jaipur) with your order code, and we will help you reschedule or cancel your pickup."
+  },
+  {
+   "id": 7,
+   "question": "How do I tell you if something isn't right with my clothes?",
+   "answer": "Tell us as soon as you can after delivery — email clothlabdotin@gmail.com with your order code, or message us on Instagram (@clothlab.jaipur). If something goes wrong, contact us and we will review your case."
+  },
+  {
+   "id": 8,
+   "question": "What happens if I miss my pickup time?",
+   "answer": "We simply call you on your registered mobile number and reschedule your pickup for another slot."
+  },
+  {
+   "id": 9,
+   "question": "Can I point out stains or delicate items?",
+   "answer": "Yes — point them out at pickup (for example: stains, delicate fabric, loose buttons). Please also check pockets before handover. We clean every garment with the process suited to its fabric."
+  },
+  {
+   "id": 10,
+   "question": "How do I delete my account or my data?",
+   "answer": "You can delete your account any time in the app (Account → Delete my account), or email us at clothlabdotin@gmail.com. Your saved name and address are removed and you are signed out."
+  },
+  {
+   "id": 11,
+   "question": "How do I raise a complaint or grievance?",
+   "answer": "Email our grievance contact at clothlabdotin@gmail.com with your order code. Your order code serves as your reference number, and we will review your complaint."
+  },
+  {
+   "id": 12,
+   "question": "How do I reach ClothLab?",
+   "answer": "Email us any time at clothlabdotin@gmail.com or message us on Instagram (@clothlab.jaipur) — and for anything about your order, we call you on your registered mobile number."
+  },
+  {
+   "id": 13,
+   "question": "What are the pickup timings?",
+   "answer": "In the app, pickup slots run from 10 AM to 8 PM, in two-hour windows. You can book up to 4 days ahead, and the earliest slot is 60 minutes from the time you book."
+  },
+  {
+   "id": 14,
+   "question": "Is there a minimum order?",
+   "answer": "No — there is no minimum order. Orders below ₹198 carry a small-order fee of ₹30, which the app shows in your order summary before you book. Pickup and delivery are always free, at every order value."
+  },
+  {
+   "id": 15,
+   "question": "What is XtraSaver?",
+   "answer": "XtraSaver is automatic in the app: when your basket reaches ₹499 on regular prices, every item is billed at its lower XtraSaver price. If a promo code saves you more, the better price applies automatically — you always pay the lower one."
+  },
+  {
+   "id": 16,
+   "question": "Do you charge per kg or per piece?",
+   "answer": "Per piece — every garment is counted and charged at its own item rate from the published price list, so your bill follows what's in your bag, item by item. Shoes are charged per pair, and carpets per sq ft. Wash & Iron covers everyday laundry — washed, ironed and returned ready to wear."
+  },
+  {
+   "id": 17,
+   "question": "Can I get my clothes back faster, or on the same day?",
+   "answer": "Every ClothLab order is back in 24–48 hours. In the app, pickup slots run 10 AM to 8 PM, and the earliest slot is 60 minutes after you book, and your clothes return within 24–48 hours of pickup — fresh, folded or hung, ready to wear."
+  },
+  {
+   "id": 18,
+   "question": "Do you serve my area?",
+   "answer": "If your address is in Jaipur within a 20 km radius of the city centre, ClothLab serves you — including areas without their own page, like Sanganer and Ajmer Road. Pickup and delivery are free; just share your address in the app while ordering."
+  },
+  {
+   "id": 19,
+   "question": "How do I track my order?",
+   "answer": "In the app, your order code appears right after you book. For anything about your order, email clothlabdotin@gmail.com with your order code or message @clothlab.jaipur on Instagram — and for order matters, ClothLab calls you on your registered mobile number."
+  },
+  {
+   "id": 20,
+   "question": "How are my clothes washed?",
+   "answer": "Every garment is cleaned with the process suited to its fabric, washed hygienically, and returned neatly folded or hung. You can flag stains or delicate items at pickup."
+  }
+ ]
+}
